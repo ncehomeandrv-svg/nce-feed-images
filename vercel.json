@@ -1,0 +1,7 @@
+{
+  "cleanUrls": false,
+  "headers": [
+    { "source": "/ads/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" } ] },
+    { "source": "/feeds/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=300" } ] }
+  ]
+}
